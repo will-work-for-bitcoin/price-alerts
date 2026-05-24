@@ -27,8 +27,6 @@ python price-alerts.py --remove-alert BTC 80000    # Remove alert
 ## Support
 If this helps you, consider supporting development:
 
-**BTC:** `1KPUa9Njq86NJwmwqVmdjZ4oC8eHrXKqf9`
-
 ## License
 MIT License
 
