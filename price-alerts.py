@@ -13,7 +13,6 @@ Usage:
     python price-alerts.py --remove-alert BTC 80000
 
 Support: https://github.com/will-work-for-bitcoin/price-alerts
-BTC Tips: 1KPUa9Njq86NJwmwqVmdjZ4oC8eHrXKqf9
 """
 
 import sys
